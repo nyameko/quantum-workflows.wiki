@@ -17,7 +17,7 @@ qw hello --executor aer --shots 1024 --seed 42 --output results
 
 The command creates a result tree, not just printed output. Inspect `manifest.json`, `summary.json` and `data/` in the directory reported by the runner. Preserve the complete result folder for debugging and science review.
 
-**No platform account required:** see [Standalone workstation and GPU notebooks](Standalone-workstation-GPU-and-notebooks.md) for independent Jupyter setup, CUDA compatibility checks and optional GPU execution.
+**No platform account required:** see [Standalone workstation and GPU notebooks](https://github.com/nyameko/quantum-workflows/wiki/Standalone-workstation-GPU-and-notebooks) for independent Jupyter setup, CUDA compatibility checks and optional GPU execution.
 
 ## First notebook
 

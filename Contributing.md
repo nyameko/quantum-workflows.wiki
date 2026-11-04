@@ -4,4 +4,4 @@ Before submitting a notebook, search [issues](https://github.com/nyameko/quantum
 
 Code PRs require lint and non-hardware tests, explicit provider extras, artifact schema compatibility and updated examples/docs. Do not merge a new curriculum label if no actual notebook or test exists. A planned module remains labelled planned.
 
-For help, provide a public reproducible minimal script/notebook, supported Python and SDK versions, expected physics, sanitized trace and output manifest. Report secrets privately. See [Developer guide](Developer-guide.md) and [Wiki policy](https://github.com/nyameko/quantum-workflows/blob/main/docs/WIKI_PUBLISHING.md).
+For help, provide a public reproducible minimal script/notebook, supported Python and SDK versions, expected physics, sanitized trace and output manifest. Report secrets privately. See [Developer guide](https://github.com/nyameko/quantum-workflows/wiki/Developer-guide) and [Wiki policy](https://github.com/nyameko/quantum-workflows/blob/main/docs/WIKI_PUBLISHING.md).

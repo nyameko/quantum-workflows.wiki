@@ -8,17 +8,17 @@
 
 | Goal | Guide |
 |---|---|
-| Install and run a first credential-free experiment | [Getting started](Getting-started.md) |
-| Find an education or specialization track | [Academy and learning paths](Academy-and-learning-paths.md) |
-| Run Bell, Ising, SQD and CPU smoke | [Reference experiments](Reference-experiments.md) |
-| Install notebooks on a standalone workstation or GPU PC | [Standalone notebooks and GPU](Standalone-workstation-GPU-and-notebooks.md) |
-| Use notebooks, Slurm, GPU or an authorised QPU | [Execution environments](Execution-environments.md) |
-| Interpret results and reproduce them | [Scientific provenance](Scientific-provenance.md) |
-| Inspect the code and develop new runners | [Developer guide](Developer-guide.md) |
-| Integrate with portal/ACP and PhotonicsLab | [Ecosystem integration](Ecosystem-integration.md) |
-| Resolve import/runtime/physics errors | [Troubleshooting](Troubleshooting.md) |
-| Understand sensitive data and remote costs | [Security and responsible science](Security-and-responsible-science.md) |
-| Contribute a validated notebook or benchmark | [Contributing](Contributing.md) |
+| Install and run a first credential-free experiment | [Getting started](https://github.com/nyameko/quantum-workflows/wiki/Getting-started) |
+| Find an education or specialization track | [Academy and learning paths](https://github.com/nyameko/quantum-workflows/wiki/Academy-and-learning-paths) |
+| Run Bell, Ising, SQD and CPU smoke | [Reference experiments](https://github.com/nyameko/quantum-workflows/wiki/Reference-experiments) |
+| Install notebooks on a standalone workstation or GPU PC | [Standalone notebooks and GPU](https://github.com/nyameko/quantum-workflows/wiki/Standalone-workstation-GPU-and-notebooks) |
+| Use notebooks, Slurm, GPU or an authorised QPU | [Execution environments](https://github.com/nyameko/quantum-workflows/wiki/Execution-environments) |
+| Interpret results and reproduce them | [Scientific provenance](https://github.com/nyameko/quantum-workflows/wiki/Scientific-provenance) |
+| Inspect the code and develop new runners | [Developer guide](https://github.com/nyameko/quantum-workflows/wiki/Developer-guide) |
+| Integrate with portal/ACP and PhotonicsLab | [Ecosystem integration](https://github.com/nyameko/quantum-workflows/wiki/Ecosystem-integration) |
+| Resolve import/runtime/physics errors | [Troubleshooting](https://github.com/nyameko/quantum-workflows/wiki/Troubleshooting) |
+| Understand sensitive data and remote costs | [Security and responsible science](https://github.com/nyameko/quantum-workflows/wiki/Security-and-responsible-science) |
+| Contribute a validated notebook or benchmark | [Contributing](https://github.com/nyameko/quantum-workflows/wiki/Contributing) |
 
 ## Current scope
 
@@ -28,13 +28,13 @@ See [README](https://github.com/nyameko/quantum-workflows/blob/main/README.md), 
 
 ## Guide discovery and support
 
-[Guide integration, issue routing and safe agent retrieval](Guide-assistance.md) · [machine-readable page index](guide-index.json). Neither documentation nor its index grants resource permissions.
+[Guide integration, issue routing and safe agent retrieval](https://github.com/nyameko/quantum-workflows/wiki/Guide-assistance) · [machine-readable page index](https://github.com/nyameko/quantum-workflows/blob/dev/docs/wiki/guide-index.json). Neither documentation nor its index grants resource permissions.
 
 
 ## Detailed scientific engineering
 
-- [Slurm runner contract](Slurm-runner-contract.md)
-- [Quantum SDK and executor matrix](Quantum-SDK-and-executor-matrix.md)
-- [Research curriculum design](Research-curriculum-design.md)
-- [Science validation and benchmarks](Science-validation-and-benchmarks.md)
-- [Notebook environments and reproducibility](Notebook-environments-and-reproducibility.md)
+- [Slurm runner contract](https://github.com/nyameko/quantum-workflows/wiki/Slurm-runner-contract)
+- [Quantum SDK and executor matrix](https://github.com/nyameko/quantum-workflows/wiki/Quantum-SDK-and-executor-matrix)
+- [Research curriculum design](https://github.com/nyameko/quantum-workflows/wiki/Research-curriculum-design)
+- [Science validation and benchmarks](https://github.com/nyameko/quantum-workflows/wiki/Science-validation-and-benchmarks)
+- [Notebook environments and reproducibility](https://github.com/nyameko/quantum-workflows/wiki/Notebook-environments-and-reproducibility)

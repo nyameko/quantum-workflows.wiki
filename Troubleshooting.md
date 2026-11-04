@@ -20,4 +20,4 @@ Inspect job name, partition, QOS, walltime and reservation policies. A site may 
 
 Check seed/shot uncertainty, Hamiltonian convention, coupling units, time-step error, qubit ordering, normalization, backend noise and exact reference. An altered experiment can pass the execution smoke but fail scientific acceptance; report both.
 
-See [scientific checks](Scientific-provenance.md) and [reference commands](Reference-experiments.md).
+See [scientific checks](https://github.com/nyameko/quantum-workflows/wiki/Scientific-provenance) and [reference commands](https://github.com/nyameko/quantum-workflows/wiki/Reference-experiments).

@@ -2,6 +2,7 @@
 - [Home](https://github.com/nyameko/quantum-workflows/wiki/Home)
 - [Getting started](https://github.com/nyameko/quantum-workflows/wiki/Getting-started)
 - [Academy and learning paths](https://github.com/nyameko/quantum-workflows/wiki/Academy-and-learning-paths)
+- [Batch-first simulator academy](https://github.com/nyameko/quantum-workflows/wiki/Batch-first-simulator-academy)
 - [Reference experiments](https://github.com/nyameko/quantum-workflows/wiki/Reference-experiments)
 - [Standalone workstation and GPU notebooks](https://github.com/nyameko/quantum-workflows/wiki/Standalone-workstation-GPU-and-notebooks)
 - [Execution environments](https://github.com/nyameko/quantum-workflows/wiki/Execution-environments)
